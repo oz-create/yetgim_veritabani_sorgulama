@@ -1,0 +1,1 @@
+# yetgim_veritabani_sorgulama
